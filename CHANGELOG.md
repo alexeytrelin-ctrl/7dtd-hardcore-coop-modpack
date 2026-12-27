@@ -1,14 +1,23 @@
 # Changelog
 
+## v1.2 — 2026-12-27 — для V3.5.0 (b16), 93 мода
+- LunarEvents 0.4.0 — пересобран из исходников под API 3.5 (AddBuff 3 аргумента), работает.
+- HS_* (9 модов: Lift, SideLift, Doors, Portal, Unlock, WorkingStuff, TraderProtection, VehicleAsDecoration, BetterEars) — исходники с GitHub Crumb3D пропатчены на поддержку 3.5 и пересобраны:
+  - HSGameVersion.cs: Supported += "3.5", Is33 включает 3.5;
+  - HS_TraderProtection / HS_WorkingStuff: убран override NetPackage.GetLength() (удалён в 3.5, используется emitted net package);
+  - HS_WorkingStuff: удалён HSPatchGodBuff (AddBuff c Vector3i удалён в 3.5).
+  - Проверено по логу: 9/9 «on supported list», 0 Harmony-ошибок.
+- VagrantStorms 1.2.0 — остаётся отключён (нет исходников; старый AddBuff).
+
 ## v1.1 — 2026-12-27 — для V3.5.0 (b16)
 - Обновлены под 3.5: `zzzCombatSandboxFLTR` 3.5.0.310, `KitsuneShugyo` 1.5.1, `KitsuneFuelSaver` 1.2.0, `KitsuneTerrainFit` 0.1.10.
-- Исключены (не работают на 3.5, ждут апдейта авторов): `HS_BetterEars`, `HS_Doors`, `HS_Lift`, `HS_Portal`, `HS_SideLift`, `HS_TraderProtection`, `HS_Unlock`, `HS_VehicleAsDecoration`, `HS_WorkingStuff` (refuse to load, поддерживают 3.0–3.4), `LunarEvents` и `VagrantStorms` (MissingMethodException: EntityBuffs.AddBuff).
-- `BOOMHEADSHOT`: Switch получил `type="bool"` (ошибка Gears XmlSettingsParserV2).
-- Итого активных модов: 83.
+- Исключены: 9× HS_*, LunarEvents, VagrantStorms.
+- `BOOMHEADSHOT`: Switch получил `type="bool"`.
+- Итого: 83 мода.
 
 ## v1.0 — 2026-11-29 — для V3.4.0 (b10)
 - Сборка на V3.4.0 (b10), 94 мода.
-- Отключено/исключено: DotCrosshair (V1-настройки несовместимы с Gears 8), AtmosphericWeather, HorizonFX, SilentFog Client/Server, KitsuneFlora (краш памяти), Ramos_MenuMusic, Khaines Reach, Echo Adaptive Backpack, PGz XL Backpack, LootableZombieCorpse dup, KitsuneTrapXP (AddLevelExp API).
-- Фиксы: IZY WeaponPack — убраны ссылки на несуществующие Upgrade Kit; zzz_HardcoreZombies — правильный xpath (`replace_passive_effect`), убран конфликт урона с Project Z; ModInfo версии; Quartz установлен (Gears UI); GearsAPI 3.0.0.0.
+- Отключено/исключено: DotCrosshair, AtmosphericWeather, HorizonFX, SilentFog Client/Server, KitsuneFlora, Ramos_MenuMusic, Khaines Reach, Echo Adaptive Backpack, PGz XL Backpack, KitsuneTrapXP.
+- Фиксы: IZY WeaponPack (битые Upgrade Kit), zzz_HardcoreZombies (xpath + убран конфликт урона с PZ), ModInfo версии, Quartz для Gears, GearsAPI 3.0.0.0.
 - Графика: туман выключен (`zzz_NoFogDay`); Bloom/SunShafts/SSAO off; FSR off.
-- Музыка: 20 public-domain/CC треков добавлены в Kitsune Blood Moon Music.
+- Музыка: 20 public-domain/CC треков в Kitsune Blood Moon Music.
