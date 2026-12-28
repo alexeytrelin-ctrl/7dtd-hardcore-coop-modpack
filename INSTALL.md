@@ -1,23 +1,20 @@
-# Установка
+# Установка (в один клик)
 
-В релизе 7 файлов:
+В релизе 7 обычных ZIP:
 
-- `BLOODRITE-Mods-Part1.zip`
-- `BLOODRITE-Mods-Part2.zip`
-- `BLOODRITE-Mods-Part3.zip`
-- `BLOODRITE-Mods-Part4.zip`
-- `BLOODRITE-IGP_Resources.zip.001`
-- `BLOODRITE-IGP_Resources.zip.002`
-- `BLOODRITE-IGP_Resources.zip.003`
+- `BLOODRITE-Mods-Part1.zip` … `Part4.zip` — папки модов (внутри Part1 также `INSTALL.bat`, `INSTALL.ps1`, `README-FIRST.txt`)
+- `BLOODRITE-IGP_Resources-Part1.zip` … `Part3.zip` — мод IGP_Resources (5 ГБ), разбитый по файлам; при распаковке в одну папку сливается в `IGP_Resources`
 
 ## Шаги
-1. Скачай **все 7 файлов** в одну папку (например `Загрузки\BLOODRITE`).
-2. Распакуй **Part1.zip, Part2.zip, Part3.zip, Part4.zip** (ПКМ → WinRAR/7-Zip → «Распаковать в текущую папку»).
-3. `BLOODRITE-IGP_Resources.zip.001` — это один архив, разрезанный на 3 тома (IGP_Resources весит ~5 ГБ). Положи все три `IGP_Resources.zip.001/.002/.003` рядом и распакуй **.001** — тома склеятся сами, получится папка `IGP_Resources`.
-4. У тебя получится **93 папки модов**. Скопируй их содержимое (все папки) в:
-   - `...\Steam\steamapps\common\7 Days To Die\Mods`
-   - согласись на замену.
-5. **Отключи EAC:** в `launchersettings.json` → `"UseEAC": false`, или запуск `7DaysToDie.exe -noeac`.
-6. Запусти игру. Первый запуск долгий.
+1. Скачай все 7 ZIP в одну папку.
+2. Распакуй все 7 архивов (WinRAR/7-Zip → «Извлечь в текущую папку»). Можно каждый в свою подпапку — не важно.
+3. Запусти **`INSTALL.bat`** (лежит рядом с Part1). Скрипт:
+   - найдёт установленную 7 Days To Die (Steam-библиотеки),
+   - скопирует все 93 папки модов в `Mods` (и сольёт 3 части IGP_Resources в одну),
+   - удалит лишние обёртки (`BLOODRITE-Mods-Part*`),
+   - отключит EAC в `launchersettings.json`.
+4. Запусти игру.
 
-Важно: не клади сами ZIP-файлы в папку Mods — игра читает только папки с `ModInfo.xml`.
+Вручную: скопировать все папки, внутри которых есть `ModInfo.xml`, в `SteamLibrary\steamapps\common\7 Days To Die\Mods`; EAC off (`"UseEAC": false` или запуск `7DaysToDie.exe -noeac`).
+
+ZIP-файлы в папку Mods не класть.

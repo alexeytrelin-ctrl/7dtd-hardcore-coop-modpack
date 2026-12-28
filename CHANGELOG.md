@@ -1,5 +1,9 @@
 # Changelog
 
+## v1.3b — 2026-12-28 — установка в один клик
+- IGP_Resources переупакован из томов .001-003 в 3 обычных ZIP (BLOODRITE-IGP_Resources-Part1..3.zip), которые сливаются в одну папку при распаковке.
+- В BLOODRITE-Mods-Part1.zip добавлены INSTALL.bat / INSTALL.ps1 / README-FIRST.txt — автоустановщик: находит игру, копирует 93 мода в Mods, чистит обёртки, отключает EAC.
+
 ## v1.3 — 2026-12-28 — исправлена упаковка
 - Вместо разрезанного `7DTD-Mods-v1.2.zip.001…007` — 4 независимых ZIP-архива (`BLOODRITE-Mods-Part1…4.zip`) + 3 тома только для тяжёлого `IGP_Resources` (5 ГБ): `BLOODRITE-IGP_Resources.zip.001…003`.
 - Состав модов тот же: 93 мода, V3.5.0 (b16).
