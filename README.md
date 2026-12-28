@@ -17,7 +17,7 @@
 - Подробности — CHANGELOG.md.
 
 ## Установка
-См. [INSTALL.md](INSTALL.md). Коротко: распаковать `7DTD-Mods-v1.1.zip.001..` (7-Zip) → папку `Mods` в каталог игры → запускать **без EAC** (`UseEAC=false` или `-noeac`).
+См. [INSTALL.md](INSTALL.md). Коротко: распаковать `BLOODRITE-Mods-Part1…4.zip` и `BLOODRITE-IGP_Resources.zip.001…003` → 93 папки модов в каталог игры → запускать **без EAC** (`UseEAC=false` или `-noeac`).
 
 ## Важно
 - EAC выключен, иначе DLL-моды не загрузятся.
