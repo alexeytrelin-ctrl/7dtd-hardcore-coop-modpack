@@ -1,6 +1,6 @@
 # BLOODRITE — Hardcore Co-op Modpack (7 Days to Die V3.5.0 b16)
 
-Готовая сборка из **93 мода** для 7 Days to Die **V3.5.0 (b16)**, собрана и вычищена под кооп.
+Готовая сборка из **94 мода** для 7 Days to Die **V3.5.0 (b16)**, собрана и вычищена под кооп.
 
 ## Что внутри
 - Хардкорные зомби: Project Z 3.4.2, DoubleG Zombies 3, Guppy's Zombies, GNS Hellish Hordes, усиленные орды на кровавой луне (`zzz_BloodMoonParty`), +40% HP зомби (`zzz_HardcoreZombies`).

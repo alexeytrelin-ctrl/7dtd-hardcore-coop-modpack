@@ -1,4 +1,4 @@
-# Список модов (93, V3.5.0 b16)
+# Список модов (94, V3.5.0 b16)
 
 | # | Мод | Версия | Источник | Папка |
 |---|---|---|---|---|
@@ -93,5 +93,6 @@
 | 89 | zzdyh_DisplaysLootPackageLocation | 1.0.0.333 | https://next.nexusmods.com/profile/FnzSir | Displays Loot Package Location |
 | 90 | ZZTong-Prefabs | 3.1.033 | https://www.nexusmods.com/7daystodie/mods/1434/ | ZZTong_Prefabs |
 | 91 | zzz_BloodMoonParty | 1.0.0 | — | zzz_BloodMoonParty |
-| 92 | zzz_HardcoreZombies | 1.0.0 | — | zzz_HardcoreZombies |
-| 93 | zzz_NoFogDay | 1.0.0 | — | zzz_NoFogDay |
+| 92 | zzz_BrutalLook | 1.0.0 | — | zzz_BrutalLook |
+| 93 | zzz_HardcoreZombies | 1.0.0 | — | zzz_HardcoreZombies |
+| 94 | zzz_NoFogDay | 1.0.0 | — | zzz_NoFogDay |
